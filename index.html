@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EOS x Ferrero Collection — Edição Especial</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header class="topbar">
+  <div class="topbar-content">
+    <div class="topbar-logos">
+      <img src="imagenstb/eos-logo.png.png" >
+      <span>×</span>
+      <img src="imagenstb/ferrero-logo.png.png" >
+    </div>
+
+        <!-- Botão de menu hambúrguer -->
+    <div class="menu-toggle" id="menu-toggle">
+      &#9776;
+    </div>
+
+
+  </div>
+</header>
+
+<!-- Menu lateral marrom -->
+<nav class="side-menu" id="side-menu">
+  <div class="close-menu" id="close-menu">&times;</div>
+  <ul>
+    <li><a href="#" data-modal="modal-quem">Quem Somos</a></li>
+    <li><a href="#" data-modal="modal-video">Vídeo</a></li>
+    <li><a href="#" data-modal="modal-fale">Fale Conosco</a></li>
+  </ul>
+</nav>
+
+
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Edição Especial</h1>
+      <p>EOS & Ferrero Collection</p>
+    </div>
+  </section>
+
+
+  <section class="collection" id="colecao">
+    <div class="container">
+      <h2>Coleção</h2>
+
+      <div class="grid">
+        
+        <div class="card">
+          <img src="imagenstb/ferrero-rocher.png.png" />
+          <div class="card-body">
+            <h3>Ferrero Rocher</h3>
+            <p>O toque cremoso da avelã envolto em chocolate.</p>
+            <a href="#rocher" class="btn">Ver detalhes do aroma</a>
+          </div>
+        </div>
+
+        
+        <div class="card">
+          <img src="imagenstb/ferrero-rondnoir.png.png" />
+          <div class="card-body">
+            <h3>Ferrero Rondnoir</h3>
+            <p>A intensidade do cacau em fragrância sofisticada.</p>
+            <a href="#rondnoir" class="btn">Ver detalhes do aroma</a>
+          </div>
+        </div>
+
+        
+        <div class="card">
+          <img src="imagenstb/raffaello.png.png" />
+          <div class="card-body">
+            <h3>Raffaello</h3>
+            <p>A leveza tropical do coco com toque de amêndoa.</p>
+            <a href="#raffaello" class="btn">Ver detalhes do aroma</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="cta">
+    <h2>Experimente a perfeição do luxo e da beleza ao seu alcance.</h2>
+    <p>100% natural • 99% orgânica • Edição especial</p>
+    <a href="#packaging-section" class="cta-btn">Veja embalagem exclusiva</a>
+  </section>
+
+  
+  <section id="packaging-section" class="packaging">
+    <div class="container">
+      <div class="pack-grid">
+        <div class="pack-image">
+          <img src="imagenstb/embalagem.png.png"  />
+        </div>
+        <div class="pack-text">
+          <h2>A embalagem</h2>
+          <div>
+            <h3>Inspirada no cuidado</h3>
+            <p>Inspirada na sofisticação da Ferrero Collection e na usabilidade dourada do design elegante da EOS.</p>
+          </div>
+          <div>
+            <h3>Da tradição ao sabor</h3>
+            <p>Presenteie com elegância. Cuide com prazer.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<footer class="footer">
+  <div class="footer-icons">
+    <img src="imagenstb/x-logo.png" >
+    <img src="imagenstb/insta-logo.png" >
+    <img src="imagenstb/face-logo.png" >
+  </div>
+</footer>
+
+
+  <div id="rocher" class="modal">
+    <div class="modal-content">
+      <h3>Ferrero Rocher</h3>
+      <img src="imagenstb/ferrero-rocher.png.png" >
+      <p>Avelã cremosa com toque de chocolate e baunilha.</p>
+      <a href="#colecao" class="close">Fechar</a>
+    </div>
+  </div>
+
+  <div id="rondnoir" class="modal">
+    <div class="modal-content">
+      <h3>Ferrero Rondnoir</h3>
+      <img src="imagenstb/ferrero-rondnoir.png.png" >
+      <p>Cacau intenso com nuances de café e baunilha negra.</p>
+      <a href="#colecao" class="close">Fechar</a>
+    </div>
+  </div>
+
+  <div id="raffaello" class="modal">
+    <div class="modal-content">
+      <h3>Raffaello</h3>
+      <img src="imagenstb/raffaello.png.png" >
+      <p>Coco suave com leve doçura de amêndoa.</p>
+      <a href="#colecao" class="close">Fechar</a>
+    </div>
+  </div>
+
+  <!-- POPUPS -->
+<div id="modal-quem" class="popup">
+  <div class="popup-content">
+    <span class="close-popup">&times;</span>
+    <h2>Quem Somos</h2>
+    <p>A parceria EOS × Ferrero une o luxo e o sabor em uma edição especial. Um encontro entre cuidado, beleza e prazer sensorial.</p>
+  </div>
+</div>
+
+<div id="modal-video" class="popup">
+  <div class="popup-content">
+    <span class="close-popup">&times;</span>
+    <h2>Vídeo</h2>
+    <p>Assista ao nosso vídeo de apresentação:</p>
+    <video controls width="100%">
+      <source src="seu-video.mp4" type="video/mp4">
+      Seu navegador não suporta vídeos.
+    </video>
+  </div>
+</div>
+
+<div id="modal-fale" class="popup">
+  <div class="popup-content">
+    <span class="close-popup">&times;</span>
+    <h2>Fale Conosco</h2>
+    <p>Entre em contato pelo e-mail: <b>contato@eosferrero.com</b></p>
+  </div>
+</div>
+
+<!-- SCRIPT DO MENU E POPUPS -->
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const sideMenu = document.getElementById('side-menu');
+  toggle.addEventListener('click', () => {
+    sideMenu.classList.toggle('open');
+  });
+
+  const popupLinks = document.querySelectorAll('.side-menu a');
+  const popups = document.querySelectorAll('.popup');
+  const closeButtons = document.querySelectorAll('.close-popup');
+
+  popupLinks.forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      const targetId = link.getAttribute('data-modal');
+      document.getElementById(targetId).classList.add('show');
+      sideMenu.classList.remove('open');
+    });
+  });
+
+  closeButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      btn.closest('.popup').classList.remove('show');
+    });
+  });
+
+  popups.forEach(p => {
+    p.addEventListener('click', e => {
+      if (e.target === p) p.classList.remove('show');
+    });
+  });
+
+    const closeMenu = document.getElementById('close-menu');
+  closeMenu.addEventListener('click', () => {
+    sideMenu.classList.remove('open');
+  });
+
+</script>
+</body>
+</html>
